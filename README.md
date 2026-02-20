@@ -1,5 +1,5 @@
 # Katas-Python
-# Katas Python: Fundamentos y Lógica de Programación
+# Proyecto Lógica: Katas Python
 
 ---
 
